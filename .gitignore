@@ -1,0 +1,15 @@
+# 构建产物
+out/
+*.dex
+*.class
+*.jar
+*.zip
+
+# 抓到的设备快照（体积大，不入库）
+*.png
+*.xml
+*_dump.txt
+
+# 工具链
+jdk*/
+r8.jar

@@ -1,0 +1,6 @@
+id=nr5g_allowed_unlock
+name=5G Allowed Network Types Unlock
+version=v1.0
+versionCode=1
+author=WorkBuddy
+description=在 GSI 上为每张 SIM 卡的 USER/CARRIER 允许制式补上 NR 位，使 5G 可被选择并驻网。仅运行时设置，不修改任何分区；删除本模块目录即完全复原。
